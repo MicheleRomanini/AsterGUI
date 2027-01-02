@@ -48,9 +48,3 @@ only. OpenSSH's `accept-new` policy trusts the first host key seen for a router
 and checks it on later connections, so verify the router's identity through a
 trusted channel before connecting. Remote backups use the `.astergui.bak`
 suffix alongside each configuration.
-
-## Tests
-
-```bash
-python3 -m unittest discover -s tests -v
-```
