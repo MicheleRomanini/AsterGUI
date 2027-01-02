@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+/AsterGUI.png
+/AsterGUI_detail.png
+/tests/test_pjsip_roundtrip.py
